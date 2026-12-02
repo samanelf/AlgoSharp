@@ -7,7 +7,7 @@ Source code for the [AlgoSharp YouTube channel](https://www.youtube.com/@algosha
 | # | Episode | Video | Code |
 |---|---------|-------|------|
 | 1 | Binary Search | [Watch](https://www.youtube.com/watch?v=zwUZVi6ZqI0) | [Ep01-BinarySearch](Ep01-BinarySearch) |
-| 2 | Selection Sort & Arrays vs Linked Lists | [Watch](https://youtu.be/VIDEO_ID_2) | [Ep02-SelectionSort](Ep02-SelectionSort) |
+| 2 | Selection Sort & Arrays vs Linked Lists | [Watch](https://youtu.be/YqeHRoj_qh4) | [Ep02-SelectionSort](Ep02-SelectionSort) |
 
 ## Run the code
 
