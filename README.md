@@ -6,7 +6,7 @@ Source code for the [AlgoSharp YouTube channel](https://www.youtube.com/@algosha
 
 | # | Episode | Video | Code |
 |---|---------|-------|------|
-| 1 | Binary Search | [Watch](https://youtu.be/VIDEO_ID_1) | [Ep01-BinarySearch](Ep01-BinarySearch) |
+| 1 | Binary Search | [Watch](https://www.youtube.com/watch?v=zwUZVi6ZqI0) | [Ep01-BinarySearch](Ep01-BinarySearch) |
 | 2 | Selection Sort & Arrays vs Linked Lists | [Watch](https://youtu.be/VIDEO_ID_2) | [Ep02-SelectionSort](Ep02-SelectionSort) |
 
 ## Run the code
@@ -43,6 +43,5 @@ Every episode ends with a small challenge. Post your answer in the YouTube comme
 ## Community
 
 - YouTube: [@algosharp](https://www.youtube.com/@algosharp)
-- Telegram: [t.me/algosharp](https://t.me/algosharp)
 
 MIT licensed.
