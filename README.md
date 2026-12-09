@@ -8,6 +8,24 @@ Source code for the [AlgoSharp YouTube channel](https://www.youtube.com/@algosha
 |---|---------|-------|------|
 | 1 | Binary Search | [Watch](https://www.youtube.com/watch?v=zwUZVi6ZqI0) | [Ep01-BinarySearch](Ep01-BinarySearch) |
 | 2 | Selection Sort & Arrays vs Linked Lists | [Watch](https://youtu.be/YqeHRoj_qh4) | [Ep02-SelectionSort](Ep02-SelectionSort) |
+| 3 | Recursion & the Call Stack | [Watch](https://youtu.be/per5WHk_g7s) | [Ep03-Recursion](Ep03-Recursion) |
+| 4 | Divide & Conquer and Quicksort | Coming soon | [Ep04-Quicksort](Ep04-Quicksort) |
+| 5 | Hash Tables | Coming soon | [Ep05-HashTables](Ep05-HashTables) |
+
+## AlgoSharp Agents: building AI agents in C#
+
+A second series on the same channel: AI agents with `Microsoft.Extensions.AI`, step by step. Every demo also runs offline (scripted) or on a local model with [Ollama](https://ollama.com).
+
+| # | Episode | Video | Code |
+|---|---------|-------|------|
+| 1 | An agent is just a loop | Coming soon | [Agents/Ep01-AgentLoop](Agents/Ep01-AgentLoop) |
+| 2 | Tool calling: the model only asks | Coming soon | [Agents/Ep02-ToolCalling](Agents/Ep02-ToolCalling) |
+| 3 | Permissions & human approval | Coming soon | [Agents/Ep03-Permissions](Agents/Ep03-Permissions) |
+
+```bash
+dotnet run --project Agents/Ep01-AgentLoop                        # scripted demo, no model needed
+dotnet run --project Agents/Ep01-AgentLoop -- --ollama llama3.2   # real local model
+```
 
 ## Run the code
 
@@ -18,6 +36,9 @@ git clone https://github.com/samanelf/AlgoSharp.git
 cd AlgoSharp
 dotnet run --project Ep01-BinarySearch
 dotnet run --project Ep02-SelectionSort
+dotnet run --project Ep03-Recursion
+dotnet run --project Ep04-Quicksort
+dotnet run --project Ep05-HashTables
 ```
 
 ## What's inside
@@ -35,6 +56,27 @@ dotnet run --project Ep02-SelectionSort
 - Why it's O(n²), and how `Array.Sort` (introsort) and LINQ `OrderBy` (stable) compare
 - Interview: is selection sort stable?
 - Bonus: the k smallest items in O(n · k)
+
+**Episode 3 — Recursion**
+- Base case and recursive case (`Countdown`, `Factorial`)
+- Searching nested folders recursively, and with a loop + `Stack<T>`
+- Why deep recursion causes a `StackOverflowException`
+- The Fibonacci trap: exponential calls vs memoization (O(n))
+- Interview: recursive palindrome check
+
+**Episode 4 — Quicksort**
+- Episode 3 challenge solution: recursive `Sum`
+- Readable quicksort (LINQ) and in-place quicksort (Lomuto partition)
+- Why the pivot matters: O(n log n) vs O(n²) on sorted input
+- What `Array.Sort` really does: introsort
+- Interview: k-th smallest with quickselect
+
+**Episode 5 — Hash Tables**
+- Episode 4 challenge solution: quicksort with a random pivot
+- `Dictionary`, `TryGetValue` and `HashSet` in practice
+- A tiny hash table with chaining, load factor and resizing (`SimpleHashMap`)
+- The `GetHashCode` trap: classes vs records, and mutated keys
+- Interview: Two Sum in O(n)
 
 ## Challenges
 
