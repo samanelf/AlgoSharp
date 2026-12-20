@@ -11,7 +11,8 @@ Source code for the [AlgoSharp YouTube channel](https://www.youtube.com/@algosha
 | 3 | Recursion & the Call Stack | [Watch](https://youtu.be/per5WHk_g7s) | [Ep03-Recursion](Ep03-Recursion) |
 | 4 | Divide & Conquer and Quicksort | [Watch](https://youtu.be/sHcv-bNNQ6Q) | [Ep04-Quicksort](Ep04-Quicksort) |
 | 5 | Hash Tables | [Watch](https://youtu.be/zdC7223jj5A) | [Ep05-HashTables](Ep05-HashTables) |
-| 6 | Graphs & Breadth-First Search | Coming soon | [Ep06-Graphs](Ep06-Graphs) |
+| 6 | Graphs & Breadth-First Search | [Watch](https://youtu.be/OlF1_N2YDuU) | [Ep06-Graphs](Ep06-Graphs) |
+| 7 | Weighted Graphs & Dijkstra's Algorithm | Coming soon | [Ep07-Dijkstra](Ep07-Dijkstra) |
 
 ## AlgoSharp Agents: building AI agents in C#
 
@@ -43,6 +44,7 @@ dotnet run --project Ep03-Recursion
 dotnet run --project Ep04-Quicksort
 dotnet run --project Ep05-HashTables
 dotnet run --project Ep06-Graphs
+dotnet run --project Ep07-Dijkstra
 ```
 
 ## What's inside
