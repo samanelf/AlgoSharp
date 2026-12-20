@@ -9,8 +9,9 @@ Source code for the [AlgoSharp YouTube channel](https://www.youtube.com/@algosha
 | 1 | Binary Search | [Watch](https://www.youtube.com/watch?v=zwUZVi6ZqI0) | [Ep01-BinarySearch](Ep01-BinarySearch) |
 | 2 | Selection Sort & Arrays vs Linked Lists | [Watch](https://youtu.be/YqeHRoj_qh4) | [Ep02-SelectionSort](Ep02-SelectionSort) |
 | 3 | Recursion & the Call Stack | [Watch](https://youtu.be/per5WHk_g7s) | [Ep03-Recursion](Ep03-Recursion) |
-| 4 | Divide & Conquer and Quicksort | Coming soon | [Ep04-Quicksort](Ep04-Quicksort) |
-| 5 | Hash Tables | Coming soon | [Ep05-HashTables](Ep05-HashTables) |
+| 4 | Divide & Conquer and Quicksort | [Watch](https://youtu.be/sHcv-bNNQ6Q) | [Ep04-Quicksort](Ep04-Quicksort) |
+| 5 | Hash Tables | [Watch](https://youtu.be/zdC7223jj5A) | [Ep05-HashTables](Ep05-HashTables) |
+| 6 | Graphs & Breadth-First Search | Coming soon | [Ep06-Graphs](Ep06-Graphs) |
 
 ## AlgoSharp Agents: building AI agents in C#
 
@@ -21,10 +22,12 @@ A second series on the same channel: AI agents with `Microsoft.Extensions.AI`, s
 | 1 | An agent is just a loop | Coming soon | [Agents/Ep01-AgentLoop](Agents/Ep01-AgentLoop) |
 | 2 | Tool calling: the model only asks | Coming soon | [Agents/Ep02-ToolCalling](Agents/Ep02-ToolCalling) |
 | 3 | Permissions & human approval | Coming soon | [Agents/Ep03-Permissions](Agents/Ep03-Permissions) |
+| 4 | MCP: tools from a separate server | Coming soon | [Agents/Ep04-MCP](Agents/Ep04-MCP) |
 
 ```bash
 dotnet run --project Agents/Ep01-AgentLoop                        # scripted demo, no model needed
 dotnet run --project Agents/Ep01-AgentLoop -- --ollama llama3.2   # real local model
+dotnet run --project Agents/Ep04-MCP/OrderDesk.Host                # MCP: host starts the server
 ```
 
 ## Run the code
@@ -39,6 +42,7 @@ dotnet run --project Ep02-SelectionSort
 dotnet run --project Ep03-Recursion
 dotnet run --project Ep04-Quicksort
 dotnet run --project Ep05-HashTables
+dotnet run --project Ep06-Graphs
 ```
 
 ## What's inside
