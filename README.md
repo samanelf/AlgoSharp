@@ -13,6 +13,7 @@ Source code for the [AlgoSharp YouTube channel](https://www.youtube.com/@algosha
 | 5 | Hash Tables | [Watch](https://youtu.be/zdC7223jj5A) | [Ep05-HashTables](Ep05-HashTables) |
 | 6 | Graphs & Breadth-First Search | [Watch](https://youtu.be/OlF1_N2YDuU) | [Ep06-Graphs](Ep06-Graphs) |
 | 7 | Weighted Graphs & Dijkstra's Algorithm | Coming soon | [Ep07-Dijkstra](Ep07-Dijkstra) |
+| 8 | Greedy Algorithms | Coming soon | [Ep08-Greedy](Ep08-Greedy) |
 
 ## AlgoSharp Agents: building AI agents in C#
 
@@ -24,11 +25,13 @@ A second series on the same channel: AI agents with `Microsoft.Extensions.AI`, s
 | 2 | Tool calling: the model only asks | Coming soon | [Agents/Ep02-ToolCalling](Agents/Ep02-ToolCalling) |
 | 3 | Permissions & human approval | Coming soon | [Agents/Ep03-Permissions](Agents/Ep03-Permissions) |
 | 4 | MCP: tools from a separate server | Coming soon | [Agents/Ep04-MCP](Agents/Ep04-MCP) |
+| 5 | RAG: grounding answers in documents | Coming soon | [Agents/Ep05-RAG](Agents/Ep05-RAG) |
 
 ```bash
 dotnet run --project Agents/Ep01-AgentLoop                        # scripted demo, no model needed
 dotnet run --project Agents/Ep01-AgentLoop -- --ollama llama3.2   # real local model
 dotnet run --project Agents/Ep04-MCP/OrderDesk.Host                # MCP: host starts the server
+dotnet run --project Agents/Ep05-RAG                              # RAG: BM25, access filter, citations
 ```
 
 ## Run the code
@@ -45,6 +48,7 @@ dotnet run --project Ep04-Quicksort
 dotnet run --project Ep05-HashTables
 dotnet run --project Ep06-Graphs
 dotnet run --project Ep07-Dijkstra
+dotnet run --project Ep08-Greedy
 ```
 
 ## What's inside
